@@ -1,6 +1,6 @@
 plugins { id 'fabric-loom' version '1.14-SNAPSHOT' }
 
-def mc = findProperty('mc') ?: '1.21.11'
+def mc = findProperty('mc') ?: '1.21.4'
 def p = new Properties()
 file("versions/${mc}.properties").withInputStream { p.load(it) }
 
