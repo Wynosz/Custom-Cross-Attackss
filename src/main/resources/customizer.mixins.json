@@ -1,0 +1,2 @@
+{ "required": true, "package": "wynos.customizer.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["GuiMixin"], "injectors": { "defaultRequire": 1 } }

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "customizer",
+  "version": "${version}",
+  "name": "Customizer crosshair and attack indicator",
+  "description": "Draw and tune your own crosshair and attack indicator, with adaptive and on-target colors.",
+  "authors": ["Wynos_"],
+  "license": "MIT",
+  "icon": "assets/customizer/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["wynos.customizer.CustomizerClient"] },
+  "mixins": ["customizer.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.14", "fabric-api": "*", "minecraft": "${mc}", "java": ">=21" }
+}
